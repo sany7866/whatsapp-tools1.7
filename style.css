@@ -1,0 +1,268 @@
+/* ============================= */
+/* Reset & Base Styles */
+/* ============================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f5f5f5;
+  color: #222;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Dark Mode */
+body.dark {
+  background: #121212;
+  color: #eee;
+}
+
+/* ============================= */
+/* Header */
+/* ============================= */
+.header {
+  background: #25D366;
+  padding: 12px 20px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo-img {
+  width: 35px;
+  margin-right: 10px;
+}
+
+/* ============================= */
+/* Navigation */
+/* ============================= */
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.nav a {
+  margin: 5px 10px;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  transition: opacity 0.3s;
+}
+
+.nav a:hover {
+  opacity: 0.8;
+}
+
+/* ============================= */
+/* Sections */
+/* ============================= */
+.tool-section {
+  max-width: 900px;
+  margin: 25px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.08);
+  transition: background 0.3s;
+}
+
+body.dark .tool-section {
+  background: #1e1e1e;
+}
+
+/* ============================= */
+/* Inputs */
+/* ============================= */
+input, textarea, select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  transition: all 0.3s;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: #25D366;
+  box-shadow: 0 0 5px rgba(37, 211, 102, 0.6);
+  outline: none;
+}
+
+body.dark input,
+body.dark textarea,
+body.dark select {
+  background: #333;
+  color: #fff;
+  border: 1px solid #555;
+}
+
+/* ============================= */
+/* Buttons */
+/* ============================= */
+button {
+  background: #25D366;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 100%;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* Header Button (Dark Mode) */
+.header button {
+  width: auto;
+  background: white;
+  color: #25D366;
+  font-weight: bold;
+}
+
+/* ============================= */
+/* Copy Buttons */
+/* ============================= */
+button {
+  width: 100%;
+  margin-top: 10px;
+  padding: 14px;
+  background: #25D366;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px; /* 👈 safe size */
+}
+
+.copy-btn:hover {
+  background: #555;
+}
+
+/* ============================= */
+/* History Panel */
+/* ============================= */
+#historyPanel {
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+#historyPanel div {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: 0.5s;
+  padding: 6px;
+  border-radius: 6px;
+}
+
+#historyPanel div.new-entry {
+  opacity: 1;
+  transform: translateY(0);
+  background: #e0ffe0;
+}
+
+/* ============================= */
+/* Toast Notification */
+/* ============================= */
+#toast {
+  visibility: hidden;
+  min-width: 200px;
+  background: #333;
+  color: #fff;
+  text-align: center;
+  border-radius: 8px;
+  padding: 12px;
+  position: fixed;
+  z-index: 999;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 14px;
+  opacity: 0;
+  transition: 0.3s;
+}
+
+#toast.show {
+  visibility: visible;
+  opacity: 1;
+  bottom: 50px;
+}
+
+/* Toast Types */
+#toast.success { background: #4caf50; }
+#toast.warning { background: #ff9800; }
+#toast.error { background: #f44336; }
+
+/* ============================= */
+/* Footer */
+/* ============================= */
+footer {
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+  background: #222;
+  color: white;
+}
+
+body.dark footer {
+  background: #000;
+}
+
+/* ============================= */
+/* Divider */
+/* ============================= */
+hr {
+  border: none;
+  height: 1px;
+  background: #ddd;
+}
+
+body.dark hr {
+  background: #444;
+}
+
+/* ============================= */
+/* Responsive */
+/* ============================= */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    text-align: center;
+  }
+button span {
+  font-size: 18px;
+}
+  .nav {
+    justify-content: center;
+    margin: 10px 0;
+  }
+
+  .nav a {
+    margin: 5px;
+  }
+
+  button {
+    font-size: 14px;
+  }
+}.tab-content {
+  display: none;
+}
+.tab-content.active {
+  display: block;
+}

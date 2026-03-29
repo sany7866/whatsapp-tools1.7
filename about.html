@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO -->
+  <title>About WA Tools - Free WhatsApp Tools</title>
+  <meta name="description" content="WA Tools provides free WhatsApp tools like direct messaging, bulk messaging, link generator, and QR tools.">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header -->
+<header class="header">
+  <div class="logo">
+    <img src="icon-192.png" class="logo-img" alt="WhatsApp Logo">
+    <h1>WA Tools</h1>
+  </div>
+
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+    <a href="disclaimer.html">Disclaimer</a>
+  </nav>
+
+  <button onclick="toggleDark()">🌙</button>
+</header>
+
+<!-- Main -->
+<main class="tool-section">
+  <h2>About WA Tools</h2>
+
+  <p><strong>WA Tools</strong> is a free online platform designed to make WhatsApp usage faster, easier, and more efficient.</p>
+
+  <hr style="margin:20px 0;">
+
+  <h3>🚀 What We Offer</h3>
+  <ul>
+    <li>Send WhatsApp messages without saving numbers</li>
+    <li>Bulk messaging tools</li>
+    <li>WhatsApp link generator</li>
+    <li>QR code generator</li>
+    <li>Simple utilities for daily use</li>
+  </ul>
+
+  <hr style="margin:20px 0;">
+
+  <h3>🎯 Our Mission</h3>
+  <p>Our mission is to provide simple, fast, and free tools that help users save time and improve communication.</p>
+
+  <hr style="margin:20px 0;">
+
+  <h3>💼 Business Services</h3>
+  <p>We also provide website and application development services. If you want to build your own tool, website, or app, feel free to contact us.</p>
+
+  <hr style="margin:20px 0;">
+
+  <h3>🔒 User Privacy</h3>
+  <p>We respect user privacy. Our tools do not store personal messages or sensitive data.</p>
+
+  <hr style="margin:20px 0;">
+
+  <h3>⚠️ Disclaimer</h3>
+  <p>WA Tools is an independent platform and is not affiliated with WhatsApp. Users are responsible for how they use the tools.</p>
+
+  <hr style="margin:20px 0;">
+
+  <h3>📞 Contact</h3>
+  <p>Email: techbusiness7866@gmail.com</p>
+  <p>WhatsApp: +923001628817</p>
+
+</main>
+
+<!-- Footer -->
+<footer>
+  <p>© 2026 WA Tools</p>
+</footer>
+
+<!-- Dark Mode Script -->
+<script>
+function toggleDark() {
+  document.body.classList.toggle("dark");
+
+  if(document.body.classList.contains("dark")){
+    localStorage.setItem("theme", "dark");
+  } else {
+    localStorage.setItem("theme", "light");
+  }
+}
+
+window.onload = function() {
+  if(localStorage.getItem("theme") === "dark"){
+    document.body.classList.add("dark");
+  }
+}
+</script>
+
+</body>
+</html>
